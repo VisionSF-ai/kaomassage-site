@@ -1,6 +1,8 @@
 export interface ServiceDuration {
   duration: string
   price: number
+  /** Direct Vagaro booking link for this service + duration. Falls back to /book when absent. */
+  vagaroUrl?: string
 }
 
 export interface Service {
@@ -30,6 +32,14 @@ export const BOOKING_URL = '/book'
 // Regenerate the embed code in Vagaro and paste its <script src> here if the widget changes.
 export const VAGARO_WIDGET_SRC =
   'https://www.vagaro.com//resources/WidgetEmbeddedLoader/OZqqDZ0mEJacT3qmV35y79oz34mC2PeFJ4mC30m9cyUeJUtjP0dDxkJEvwRapWUgZawifCs7fYJEPwMc8?v=w38jQthe0zyaxTGKJRFd4KU4TFYbmxo32QXlSGG9OQr#'
+// Direct Vagaro links for Cryo T-Shock treatments. Not used while Cryo is
+// email-appointment only — wire into src/app/cryo-t-shock/page.tsx to re-enable.
+export const CRYO_VAGARO_LINKS = [
+  { label: 'Body Sculpting', url: 'https://www.vagaro.com/cl/ftNOV9gQVdyiqtJwU85yDAvesgtjshUBjDtU-VYGyN0=' },
+  { label: 'Small Area', url: 'https://www.vagaro.com/cl/InUXEgYqnSMxOlSrlWxYBk5eDZiaWpWcJC3RZRHxJas=' },
+  { label: 'Facial', url: 'https://www.vagaro.com/cl/66E2BWMRAapB8gx2FoTO3vXRDdqWjlj86oyqt0MyJao=' },
+]
+
 // Direct Vagaro booking page — fallback if the embedded widget can't load.
 export const VAGARO_BOOKING_PAGE = 'https://www.vagaro.com/kaomassage'
 export const PHONE = '1 (408) 966-3188'
@@ -105,9 +115,21 @@ export const services: Service[] = [
     image: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=80&auto=format&fit=crop',
     imageAlt: 'Client resting in prone position during a calming Swedish relaxation massage',
     durations: [
-      { duration: '60 min', price: 105 },
-      { duration: '90 min', price: 155 },
-      { duration: '120 min', price: 205 },
+      {
+        duration: '60 min',
+        price: 105,
+        vagaroUrl: 'https://www.vagaro.com/cl/8lZBhmMIX4e8DdFY1P8uNkGP4xLtlcv~FRjRlkagBFs=',
+      },
+      {
+        duration: '90 min',
+        price: 155,
+        vagaroUrl: 'https://www.vagaro.com/cl/CXI17r8cAfu7Xbdv0vdbMCaa4aPkt3Rh0-TbNBU1EEo=',
+      },
+      {
+        duration: '120 min',
+        price: 205,
+        vagaroUrl: 'https://www.vagaro.com/cl/Ue8-qs4i6NnmnaKhFg3b5tTTofkN8zrNuOEJkaaraUQ=',
+      },
     ],
   },
   {
@@ -134,9 +156,21 @@ export const services: Service[] = [
     imageAlt: 'Heated basalt stones placed along a client\'s back during hot stone massage',
     tag: 'Signature',
     durations: [
-      { duration: '60 min', price: 130 },
-      { duration: '90 min', price: 185 },
-      { duration: '120 min', price: 240 },
+      {
+        duration: '60 min',
+        price: 130,
+        vagaroUrl: 'https://www.vagaro.com/cl/iW1W~43TgnkZyEPkmLxcTPVWcSFFXVolxR~-7rl6JeA=',
+      },
+      {
+        duration: '90 min',
+        price: 185,
+        vagaroUrl: 'https://www.vagaro.com/cl/MyogjXRnfb2SWMGnKl4YQRiAmal3y0JOEZ9B2rsY724=',
+      },
+      {
+        duration: '120 min',
+        price: 240,
+        vagaroUrl: 'https://www.vagaro.com/cl/k~pqar3z3dwt2DYfrW-RF6d3QqhpUExDuTy~T2yzQro=',
+      },
     ],
   },
   {
@@ -148,8 +182,16 @@ export const services: Service[] = [
     image: 'https://images.unsplash.com/photo-1675159364623-6938e10245f0?w=800&q=80&auto=format&fit=crop',
     imageAlt: 'Therapist applying precise pressure to reflex points on a client\'s foot',
     durations: [
-      { duration: '30 min', price: 60 },
-      { duration: '60 min', price: 95 },
+      {
+        duration: '30 min',
+        price: 60,
+        vagaroUrl: 'https://www.vagaro.com/cl/Uw~YvBbSRTxUhkgH5LAbNXMbynHkMr8Tub3S6fQMkv8=',
+      },
+      {
+        duration: '60 min',
+        price: 95,
+        vagaroUrl: 'https://www.vagaro.com/cl/OZhBROQFKJAmui9rLxF~UATjiPhsmVIQ3DHZywk7YDk=',
+      },
     ],
   },
   {

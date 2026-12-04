@@ -79,6 +79,24 @@ export default function BookPage() {
       <section className="section-gap bg-white" id="booking">
         <div className="container-max section-padding">
           <VagaroWidget />
+          <p className="text-center text-sand-600 text-sm mt-6 max-w-xl mx-auto">
+            <span className="font-medium text-sand-800">Special requests?</span>{' '}
+            For couples sessions, groups, gift cards or events,{' '}
+            <a
+              href={`sms:+${PHONE.replace(/\D/g, '')}`}
+              className="text-forest-600 hover:text-forest-700 underline underline-offset-4"
+            >
+              text us
+            </a>{' '}
+            or{' '}
+            <a
+              href={`mailto:${EMAIL}?subject=${encodeURIComponent('Special booking request')}`}
+              className="text-forest-600 hover:text-forest-700 underline underline-offset-4"
+            >
+              email us
+            </a>
+            .
+          </p>
         </div>
       </section>
 

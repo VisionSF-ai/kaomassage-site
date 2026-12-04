@@ -27,7 +27,6 @@ export default function BookingCTA() {
 
           <p className="text-sand-300 text-lg font-light leading-relaxed mb-10">
             Book online in a minute — choose your treatment and pick a time.
-            Choose your treatment, preferred time, and let us handle the rest.
           </p>
 
           <a

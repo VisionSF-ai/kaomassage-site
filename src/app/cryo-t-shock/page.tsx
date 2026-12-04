@@ -2,7 +2,13 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import BookingCTA from '@/components/sections/BookingCTA'
-import { services } from '@/lib/services'
+import { services, EMAIL } from '@/lib/services'
+
+// Cryo T-Shock is booked by email appointment only (not through Vagaro for now).
+function cryoMailto(option?: string) {
+  const subject = `Cryo T-Shock appointment request${option ? ` – ${option}` : ''}`
+  return `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}`
+}
 
 export const metadata: Metadata = {
   title: 'Cryo T-Shock Cupertino',
@@ -128,9 +134,10 @@ export default function CryoTShockPage() {
           <p className="text-sand-200 text-base font-light leading-relaxed max-w-md mx-auto mb-8">
             Localized cryotherapy for body contouring and skin rejuvenation.
           </p>
-          <Link href="/book" className="btn-primary py-4 px-10 text-xs">
-            Book Now
-          </Link>
+          <a href={cryoMailto()} className="btn-primary py-4 px-10 text-xs">
+            Email to Book
+          </a>
+          <p className="text-sand-300 text-xs mt-4">By appointment only</p>
         </div>
       </section>
 
@@ -272,16 +279,27 @@ export default function CryoTShockPage() {
                 <p className="text-sand-600 text-sm leading-relaxed mb-6 flex-1">
                   {tier.description}
                 </p>
-                <Link
-                  href="/book"
-                  aria-label={`Book Cryo T-Shock — ${tier.label}`}
+                <a
+                  href={cryoMailto(tier.label)}
+                  aria-label={`Email to book Cryo T-Shock — ${tier.label}`}
                   className="btn-primary py-3 px-6 text-xs self-start"
                 >
-                  Book
-                </Link>
+                  Email to Book
+                </a>
               </div>
             ))}
           </div>
+          <p className="mt-10 max-w-6xl border-t border-sand-200 pt-8 text-sm text-sand-600">
+            <span className="font-medium text-sand-800">By appointment only.</span>{' '}
+            Email{' '}
+            <a
+              href={cryoMailto()}
+              className="text-forest-600 hover:text-forest-700 underline underline-offset-4"
+            >
+              {EMAIL}
+            </a>{' '}
+            and we&apos;ll schedule your consultation and treatment.
+          </p>
         </div>
       </section>
 
