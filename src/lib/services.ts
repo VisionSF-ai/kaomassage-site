@@ -71,9 +71,21 @@ export const services: Service[] = [
     featured: true,
     tag: 'Most Popular',
     durations: [
-      { duration: '60 min', price: 110 },
-      { duration: '90 min', price: 160 },
-      { duration: '120 min', price: 210 },
+      {
+        duration: '60 min',
+        price: 110,
+        vagaroUrl: 'https://www.vagaro.com/cl/fUrSCm9sMcQDZVQexVZ0bEvCHMnb4MCq7fsWSikd-Gw=',
+      },
+      {
+        duration: '90 min',
+        price: 160,
+        vagaroUrl: 'https://www.vagaro.com/cl/qY57gIKuBWdsVA8uSm1DvCVmy-G4k28FDc1eUYVXnLg=',
+      },
+      {
+        duration: '120 min',
+        price: 210,
+        vagaroUrl: 'https://www.vagaro.com/cl/XcWOGUOFDl1DISdpxh-SkHSPA0eRcTVH7OsbjU5v6bM=',
+      },
     ],
   },
   {
@@ -86,9 +98,21 @@ export const services: Service[] = [
     imageAlt: 'Therapist working with both hands on a client\'s back and shoulders',
     featured: true,
     durations: [
-      { duration: '60 min', price: 105 },
-      { duration: '90 min', price: 155 },
-      { duration: '120 min', price: 205 },
+      {
+        duration: '60 min',
+        price: 105,
+        vagaroUrl: 'https://www.vagaro.com/cl/zpe0nk-k8i7IxE5RAnil0ZYQ25K0BaizuScf~pcZQow=',
+      },
+      {
+        duration: '90 min',
+        price: 155,
+        vagaroUrl: 'https://www.vagaro.com/cl/Hb9UOb--hoMnDi9l64pwkpOfYQeTgT1pq0gcOuXAooQ=',
+      },
+      {
+        duration: '120 min',
+        price: 205,
+        vagaroUrl: 'https://www.vagaro.com/cl/qm-EThPRhHAupuNbu0-77nlgjpGoQtMpfGbczs8e0x8=',
+      },
     ],
   },
   {
@@ -101,9 +125,21 @@ export const services: Service[] = [
     imageAlt: 'Therapist applying firm pressure to a client\'s back muscles during deep tissue massage',
     featured: true,
     durations: [
-      { duration: '60 min', price: 120 },
-      { duration: '90 min', price: 175 },
-      { duration: '120 min', price: 230 },
+      {
+        duration: '60 min',
+        price: 120,
+        vagaroUrl: 'https://www.vagaro.com/cl/WjNsF5Jiz7mKqZv0HoV1quENMbduDpbZkDdgczxQPVg=',
+      },
+      {
+        duration: '90 min',
+        price: 175,
+        vagaroUrl: 'https://www.vagaro.com/cl/39e2veSDw3elWcaKpz3sAfpPx8jCQ2E848R3r2lOMX8=',
+      },
+      {
+        duration: '120 min',
+        price: 230,
+        vagaroUrl: 'https://www.vagaro.com/cl/4RlqtvrIEuYS3KzmOO4fuA3OOwelPi1WY9hGvYunqFM=',
+      },
     ],
   },
   {
@@ -141,9 +177,21 @@ export const services: Service[] = [
     image: 'https://images.unsplash.com/photo-1672015521020-ab4f86d5cc00?w=800&q=80&auto=format&fit=crop',
     imageAlt: 'Natural massage oil bottles and botanicals arranged for an aromatherapy session',
     durations: [
-      { duration: '60 min', price: 115 },
-      { duration: '90 min', price: 165 },
-      { duration: '120 min', price: 220 },
+      {
+        duration: '60 min',
+        price: 115,
+        vagaroUrl: 'https://www.vagaro.com/cl/hsXzmvPt2JlCexQUd6SQUAFj0P4rt-V5WAwpTnO4Yac=',
+      },
+      {
+        duration: '90 min',
+        price: 165,
+        vagaroUrl: 'https://www.vagaro.com/cl/pO3bL46pxH8J2GnRYeiE9l9pRRmQbkCawbRLNVNcnhI=',
+      },
+      {
+        duration: '120 min',
+        price: 220,
+        vagaroUrl: 'https://www.vagaro.com/cl/IGpmYO6jTt5ksDYBa4Vx1KG2z9xT~dYQXWLppRPlqrk=',
+      },
     ],
   },
   {
@@ -216,7 +264,11 @@ export const services: Service[] = [
     image: 'https://images.unsplash.com/photo-1700522924565-9fad1c05469e?w=800&q=80&auto=format&fit=crop',
     imageAlt: 'Therapist working on a client\'s upper back and shoulder muscles in a professional spa',
     durations: [
-      { duration: '30 min', price: 65 },
+      {
+        duration: '30 min',
+        price: 65,
+        vagaroUrl: 'https://www.vagaro.com/cl/1H6GAmK9RllCgQwbiyB7qsrDdOGf~1yxt-lnAH470hg=',
+      },
     ],
   },
 ]
