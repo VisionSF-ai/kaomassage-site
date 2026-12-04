@@ -26,7 +26,7 @@ export default function BookingCTA() {
           </h2>
 
           <p className="text-sand-300 text-lg font-light leading-relaxed mb-10">
-            Submit a quick booking request and we will confirm your session.
+            Book online in a minute — choose your treatment and pick a time.
             Choose your treatment, preferred time, and let us handle the rest.
           </p>
 

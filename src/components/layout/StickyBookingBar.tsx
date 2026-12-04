@@ -1,4 +1,12 @@
+'use client'
+
+import { usePathname } from 'next/navigation'
+
 export default function StickyBookingBar() {
+  // Hidden on /book: the booking widget is already on screen and the bar would cover it.
+  const pathname = usePathname()
+  if (pathname?.startsWith('/book')) return null
+
   return (
     <div className="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-forest-700 safe-pb">
       <a

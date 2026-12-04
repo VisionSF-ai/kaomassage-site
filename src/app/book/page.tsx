@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
 import { PHONE, EMAIL } from '@/lib/services'
-import BookingRequestForm from '@/components/sections/BookingRequestForm'
+import VagaroWidget from '@/components/sections/VagaroWidget'
 
 export const metadata: Metadata = {
   title: 'Book a Session',
   description:
-    'Request a Thai massage appointment at Kao Thai Wellness in Cupertino, CA. Fill out our booking request form and we will confirm your session.',
+    'Book a Thai massage appointment online at Kao Thai Wellness in Cupertino, CA. Choose your service, therapist and time and get instant confirmation.',
   alternates: {
     canonical: 'https://kaomassage.com/book',
   },
@@ -14,15 +14,15 @@ export const metadata: Metadata = {
 const steps = [
   {
     number: '01',
-    title: 'Submit your request',
+    title: 'Choose your treatment',
     description:
-      'Fill out the form with your preferred service, date, and time. It only takes a minute.',
+      'Pick a service and session length, and add any enhancements you would like.',
   },
   {
     number: '02',
-    title: 'We confirm availability',
+    title: 'Select a time',
     description:
-      'We will reach out by phone or email within one business day to confirm your appointment.',
+      'See live availability, choose a time that suits you, and get instant confirmation by email or text.',
   },
   {
     number: '03',
@@ -47,7 +47,7 @@ const faqs = [
   },
   {
     q: 'Can I add enhancements at the time of my session?',
-    a: 'Yes — our CBD, Hot Stone, and Aromatherapy add-ons can be requested when you arrive, subject to availability. We recommend mentioning your preference in the notes field when requesting your booking.',
+    a: 'Yes — our CBD, Hot Stone, and Aromatherapy add-ons can be requested when you arrive, subject to availability. You can also add them when booking online.',
   },
   {
     q: 'Is gratuity included?',
@@ -69,16 +69,16 @@ export default function BookPage() {
           <p className="eyebrow text-gold-400 mb-4">Reserve Your Visit</p>
           <h1 className="heading-lg text-white mb-4">Book a Session</h1>
           <p className="text-sand-300 text-lg font-light max-w-xl mx-auto">
-            Submit a request and we will reach out to confirm your appointment.
-            No payment required.
+            Choose your treatment and pick a time. Your appointment is confirmed
+            instantly.
           </p>
         </div>
       </section>
 
-      {/* Form section */}
-      <section className="section-gap bg-white" id="booking-form">
+      {/* Live booking (Vagaro) */}
+      <section className="section-gap bg-white" id="booking">
         <div className="container-max section-padding">
-          <BookingRequestForm />
+          <VagaroWidget />
         </div>
       </section>
 
@@ -130,8 +130,8 @@ export default function BookPage() {
           </div>
 
           <div className="text-center mt-12">
-            <a href="#booking-form" className="btn-primary py-4 px-10">
-              Fill Out the Form
+            <a href="#booking" className="btn-primary py-4 px-10">
+              Book Now
             </a>
           </div>
         </div>

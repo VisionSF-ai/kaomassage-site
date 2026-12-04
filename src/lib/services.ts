@@ -25,6 +25,13 @@ export interface Addon {
 }
 
 export const BOOKING_URL = '/book'
+
+// Vagaro "In Website" booking widget (Vagaro → Settings → Online Booking → Widgets).
+// Regenerate the embed code in Vagaro and paste its <script src> here if the widget changes.
+export const VAGARO_WIDGET_SRC =
+  'https://www.vagaro.com//resources/WidgetEmbeddedLoader/OZqqDZ0mEJacT3qmV35y79oz34mC2PeFJ4mC30m9cyUeJUtjP0dDxkJEvwRapWUgZawifCs7fYJEPwMc8?v=w38jQthe0zyaxTGKJRFd4KU4TFYbmxo32QXlSGG9OQr#'
+// Direct Vagaro booking page — fallback if the embedded widget can't load.
+export const VAGARO_BOOKING_PAGE = 'https://www.vagaro.com/kaomassage'
 export const PHONE = '1 (408) 966-3188'
 export const EMAIL = 'bookings@kaomassage.com'
 export const ADDRESS = '20540 Stevens Creek Blvd Studio 26'

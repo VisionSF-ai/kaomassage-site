@@ -147,7 +147,7 @@ export default function ContactPage() {
           {/* Direct booking prompt */}
           <div className="text-center mt-14">
             <p className="text-sand-600 mb-4 text-sm">
-              Ready to book? Submit a request and we&apos;ll confirm your session.
+              Ready to book? Pick a time online and youReady to book? Submit a request and we&apos;ll confirm your session.apos;re confirmed instantly.
             </p>
             <a
               href="/book"
